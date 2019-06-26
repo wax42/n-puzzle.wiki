@@ -39,3 +39,4 @@ Si dimension de la matrice est pair alors:
 
 ```
 
+https://www.geeksforgeeks.org/check-instance-15-puzzle-solvable/
