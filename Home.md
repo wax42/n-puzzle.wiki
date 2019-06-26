@@ -26,6 +26,16 @@ Si a > b AND a != 0 AND b != 0
 1 : 1 > 8, 1 > 2, ..., 1 > 5
 8 : 8 > 2, ...
 
+On doit faire en sorte de creer une nouvelle matrice ayant les nombres dans l ordre apr raport au deplacement en escalier
+
+Si dimension de la matrice est impair alors:
+   true si N  est pair (even)
+   false si N est impair (odd)
+
+Si dimension de la matrice est pair alors:
+      Si position de l empty element est pair alors : 
+            Si N est pair et X from bottom est impair alors solvable
+            Si N est impair et X from botom est impair alors solvable
 
 ```
 
