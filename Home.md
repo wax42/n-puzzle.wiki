@@ -42,7 +42,8 @@ Ajouter l'element de depart
 Tant qu'il reste au moins un chemin dans notre openlist OU solution trouvé:
     Recuperer le premier element dans l'open list
     Generer les solution possible a n+1
-         Add dans notre open-list les chemins non present dans notre closed list
+         Pour chaque chemins non present dans la closed list ou l'open list:
+             Calculer le cout du chemin : heuristique + cout lie a la profondeur de notre solution
     Si on a trouve la solution
          Retourner la solution et mettre fin a notre algo
     Sinon
