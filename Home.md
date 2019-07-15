@@ -34,8 +34,20 @@ prétraitement, et ne consommant que peu de mémoire.
 ???
 
 ## ALGO A* généraliste speudocode
+```
+OpenList : contient la liste des possible
+ClosedList : contient les chemins déjà exploré
 
-
+Ajouter l'element de depart
+Tant qu'il reste au moins un chemin dans notre openlist OU solution trouvé:
+    Recuperer le premier element dans l'open list
+    Generer les solution possible a n+1
+         Add dans notre open-list les chemins non present dans notre closed list
+    Si on a trouve la solution
+         Retourner la solution et mettre fin a notre algo
+    Sinon
+         Ajouter l'element actuel a notre closed list
+```
 
 ## ALGO A* pour resoudre le npuzzle.
 
@@ -77,5 +89,10 @@ Si dimension de la matrice est pair alors:
             Si N est impair et X from botom est impair alors solvable
 
 ```
+
+# choix des structures de donnees a utiliser:
+openlist   : priority queue pour trier les elements du plus petit au plus grand
+
+closedlist : setlist pour permettre un temps d'acces en O(1) 
 
 https://www.geeksforgeeks.org/check-instance-15-puzzle-solvable/
