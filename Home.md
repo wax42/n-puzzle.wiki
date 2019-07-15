@@ -23,10 +23,19 @@ L'algorithme A*, est un algo de recherche dans un graphe permettant de trouver l
 ### Présentation de l'algorithme A*
 
 ```
-L'algorithme A* est un algorithme de recherche de chemin dans un graphe entre un nœud initial et un nœud final. Il utilise une évaluation heuristique sur chaque nœud pour estimer le meilleur chemin y passant, et visite ensuite les nœuds par ordre de cette évaluation heuristique. C'est un algorithme simple, ne nécessitant pas de prétraitement, et ne consommant que peu de mémoire.
+L'algorithme A* est un algorithme de recherche de chemin dans un graphe entre un nœud initial et un nœud final. 
+Il utilise une évaluation heuristique sur chaque nœud pour estimer le meilleur chemin y passant, et visite 
+ensuite les nœuds par ordre de cette évaluation heuristique. C'est un algorithme simple, ne nécessitant pas de 
+prétraitement, et ne consommant que peu de mémoire.
 ```
 
 ## Heuristique
+
+???
+
+## ALGO A* généraliste speudocode
+
+
 
 ## ALGO A* pour resoudre le npuzzle.
 
