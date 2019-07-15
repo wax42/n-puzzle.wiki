@@ -33,6 +33,12 @@ prétraitement, et ne consommant que peu de mémoire.
 
 ???
 
+### gaschnig:
+
+### hamming : 
+
+### manhattan : 
+
 ## ALGO A* généraliste speudocode
 ```
 OpenList : contient la liste des possible
