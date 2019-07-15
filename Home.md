@@ -1,6 +1,17 @@
 # Le projet npuzzle:
 
-Le projet a pour objectif de creer un solver de tauquin de dimension N*N
+Le projet a pour objectif de creer un solver de taquin de dimension N*N
+
+## Input
+Le programme prend en entré un fichier contenant le taquin ainsi des possibles commentaires
+### Exemple de fichier d'entree:
+```
+# This puzzle is solvable
+3
+7 5 0
+2 3 8
+4 6 1
+```
 
 ## Algorithme A*:
 
