@@ -1,8 +1,8 @@
-#Le projet npuzzle:
+# Le projet npuzzle:
 
 Le projet a pour objectif de creer un solver de tauquin de dimension N*N
 
-##Algorithme A*:
+## Algorithme A*:
 
 L'algorithme A*, est un algo de recherche dans un graphe permettant de trouver le chemain entre un noeud initial et un noeud final.
 
