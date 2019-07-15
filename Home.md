@@ -1,3 +1,8 @@
+*Le projet npuzzle:*
+
+Le porjet a pour objectif de creer un solver de tauquin de dimension N*N
+
+
 ALGO A* pour resoudre le npuzzle.
 
 Verifier que l on peut resoudre le puzzle:
