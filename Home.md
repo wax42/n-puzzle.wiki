@@ -1,11 +1,16 @@
-*Le projet npuzzle:*
+# Le projet npuzzle:
 
-Le porjet a pour objectif de creer un solver de tauquin de dimension N*N
+Le projet a pour objectif de creer un solver de tauquin de dimension N*N
 
+## Algorithme A*:
 
-ALGO A* pour resoudre le npuzzle.
+L'algorithme A*, est un algo de recherche dans un graphe permettant de trouver le chemain entre un noeud initial et un noeud final.
 
-Verifier que l on peut resoudre le puzzle:
+## Heuristique
+
+## ALGO A* pour resoudre le npuzzle.
+
+Verifier que l'on peut résoudre le puzzle:
 
 ```
 to solve :
@@ -18,7 +23,7 @@ target:
 4 5 6
 7 8 x
 
-Ste1 : tranformation en tableau a une dimension:
+Step1 : transformation en tableau a une dimension:
 
 unsolve : 1 8 2 0 4 3 7 6 5
 target  : 1 2 3 4 5 6 7 8 0
