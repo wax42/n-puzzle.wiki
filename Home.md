@@ -132,7 +132,7 @@ usage: main.py [-h] -f F [-e {hamming,manhattan,gaschnig}] [--save SAVE]
                [--stats] [--factor FACTOR]
 ```
 
-**2) interface web : **
+**2) interface web :**
 
 ```
 source env/bin/activate
