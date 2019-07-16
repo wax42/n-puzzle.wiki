@@ -120,7 +120,7 @@ openlist   : priority queue pour trier les elements du plus petit au plus grand
 closedlist : setlist pour permettre un temps d'acces en O(1) (utilise les table de hash)
 ![](https://github.com/wax42/n-puzzle/blob/master/ressource/complexicty.png)
 
-source :
+## source :
 
 https://www.geeksforgeeks.org/check-instance-15-puzzle-solvable/
 
