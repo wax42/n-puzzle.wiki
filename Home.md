@@ -48,8 +48,11 @@ Une heuristique admissible ne surestime jamais le coˆut r´eel pour atteindre
 le but. Elle est optimiste
 
 ### gaschnig:
+Gaschnig a introduit le 9MAXSWAP problème, "une case peut bouger du carré A au B si B est blanc mais A et B non pas besoin d'être adjacent" afin de résoudre ce problème dans notre algorithme nous appliquons MAXSORT comme une heuristique pour le jeu de puzzle, nous prenons le nombre de commutateurs comme coût heuristique pour tout nœud de recherche.
+
 
 ### hamming : 
+la distance de hamming, appelée aussi "Tiles Out-of-place" compte simplement toutes les pièces mal placées.
 
 ### manhattan : 
 La distance de Manhattan, appelée aussi taxi-distance, est la distance entre deux points parcourue par un taxi 
