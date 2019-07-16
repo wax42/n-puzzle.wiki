@@ -52,7 +52,7 @@ Gaschnig a introduit le 9MAXSWAP problème, "une case peut bouger du carré A au
 
 
 ### hamming : 
-la distance de hamming, appelée aussi "Tiles Out-of-place" compte simplement toutes les pièces mal placées.
+La distance de hamming, appelée aussi "Tiles Out-of-place" compte simplement toutes les pièces mal placées.
 
 ### manhattan : 
 La distance de Manhattan, appelée aussi taxi-distance, est la distance entre deux points parcourue par un taxi 
