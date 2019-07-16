@@ -123,6 +123,23 @@ openlist   : priority queue pour trier les elements du plus petit au plus grand
 closedlist : setlist pour permettre un temps d'acces en O(1) (utilise les table de hash)
 ![](https://github.com/wax42/n-puzzle/blob/master/ressource/complexicty.png)
 
+# Utiliser le solver
+
+1) Ligne de commande :
+```
+python main.py
+usage: main.py [-h] -f F [-e {hamming,manhattan,gaschnig}] [--save SAVE]
+               [--stats] [--factor FACTOR]
+```
+
+2) interface web : 
+
+```
+source env/bin/activate
+python3 tornado_websocket.py 
+python3 file_server.py
+```
+
 ## source :
 
 https://www.geeksforgeeks.org/check-instance-15-puzzle-solvable/
