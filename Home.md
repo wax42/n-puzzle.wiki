@@ -22,7 +22,7 @@ Le programme prend en entré un fichier contenant le taquin ainsi des possibles 
 
 ## Algorithme A*:
 
-L'algorithme A*, est un algo de recherche dans un graphe permettant de trouver le chemain entre un noeud initial et un noeud final.
+L'algorithme A*, est un algo de recherche dans un graphe permettant de trouver le chemin entre un noeud initial et un noeud final.
 
 ### Présentation de l'algorithme A*
 
@@ -31,6 +31,9 @@ L'algorithme A* est un algorithme de recherche de chemin dans un graphe entre un
 Il utilise une évaluation heuristique sur chaque nœud pour estimer le meilleur chemin y passant, et visite 
 ensuite les nœuds par ordre de cette évaluation heuristique. C'est un algorithme simple, ne nécessitant pas de 
 prétraitement, et ne consommant que peu de mémoire.
+
+Pour l'algo A*        on va mettre le g(n) a 1
+Pour le greedy search on va mettre le g(n) a 0
 ```
 ## fonction de cout
 
