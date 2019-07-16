@@ -28,7 +28,13 @@ Il utilise une évaluation heuristique sur chaque nœud pour estimer le meilleur
 ensuite les nœuds par ordre de cette évaluation heuristique. C'est un algorithme simple, ne nécessitant pas de 
 prétraitement, et ne consommant que peu de mémoire.
 ```
+## fonction de cout
 
+```
+g(n) est le cout de l’etat initial a l’etat n
+h(n) est le cout estime pour atteindre l’etat final
+f(n) est le cout total estime pour aller de l’etat initial a l’etat final
+```
 ## Heuristique
 
 Une heuristique admissible ne surestime jamais le coˆut r´eel pour atteindre
