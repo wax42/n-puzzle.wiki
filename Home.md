@@ -125,14 +125,14 @@ closedlist : setlist pour permettre un temps d'acces en O(1) (utilise les table 
 
 # Utiliser le solver
 
-1) Ligne de commande :
+**1) Ligne de commande :**
 ```
 python main.py
 usage: main.py [-h] -f F [-e {hamming,manhattan,gaschnig}] [--save SAVE]
                [--stats] [--factor FACTOR]
 ```
 
-2) interface web : 
+**2) interface web : **
 
 ```
 source env/bin/activate
