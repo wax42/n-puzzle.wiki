@@ -4,6 +4,7 @@ Le projet a pour objectif de creer un solver de taquin de dimension N*N
 
 ## Input
 Le programme prend en entré un fichier contenant le taquin ainsi des possibles commentaires
+
 ### Exemple de fichier d'entree:
 ```
 # This puzzle is solvable
@@ -15,6 +16,9 @@ Le programme prend en entré un fichier contenant le taquin ainsi des possibles 
 
 ## Output:
 
+* liste de chemin de l'état initial a l'état final
+
+* statistique
 
 ## Algorithme A*:
 
@@ -111,6 +115,14 @@ Si dimension de la matrice est pair alors:
 # choix des structures de donnees a utiliser:
 openlist   : priority queue pour trier les elements du plus petit au plus grand
 
+![priority queue image](https://www.codingfriends.com/wp-content/uploads/2010/06/assignment4-part2.jpg)
+
 closedlist : setlist pour permettre un temps d'acces en O(1) 
 
+
+source :
+
 https://www.geeksforgeeks.org/check-instance-15-puzzle-solvable/
+
+https://www.codingfriends.com/index.php/2010/06/21/priority-queues/
+
