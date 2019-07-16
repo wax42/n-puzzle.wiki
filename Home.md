@@ -117,8 +117,8 @@ openlist   : priority queue pour trier les elements du plus petit au plus grand
 
 ![priority queue image](https://www.codingfriends.com/wp-content/uploads/2010/06/assignment4-part2.jpg)
 
-closedlist : setlist pour permettre un temps d'acces en O(1) 
-
+closedlist : setlist pour permettre un temps d'acces en O(1) (utilise les table de hash)
+![](https://github.com/wax42/n-puzzle/blob/master/ressource/complexicty.png)
 
 source :
 
@@ -126,3 +126,4 @@ https://www.geeksforgeeks.org/check-instance-15-puzzle-solvable/
 
 https://www.codingfriends.com/index.php/2010/06/21/priority-queues/
 
+https://en.wikipedia.org/wiki/Search_data_structure
