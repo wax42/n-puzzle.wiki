@@ -31,13 +31,18 @@ prétraitement, et ne consommant que peu de mémoire.
 
 ## Heuristique
 
-???
+Une heuristique admissible ne surestime jamais le coˆut r´eel pour atteindre
+le but. Elle est optimiste
 
 ### gaschnig:
 
 ### hamming : 
 
 ### manhattan : 
+La distance de Manhattan, appelée aussi taxi-distance, est la distance entre deux points parcourue par un taxi 
+lorsqu'il se déplace dans une ville où les rues sont agencées selon un réseau ou quadrillage.
+
+Dans le cas du npuzzle
 
 ## ALGO A* généraliste speudocode
 ```
